@@ -1,0 +1,16 @@
+{
+    "description": "One sentence about what your extension does",
+    "tags": [],
+    "icon": "fa-puzzle-piece",
+    "about": "What it does, and why somebody wants it.",
+    "steps": [
+        "The first thing to press or write.",
+        "What you see then."
+    ],
+    "notes": [],
+    "commands": [],
+    "touches": {
+        "stated_by": "author",
+        "version": "1.0.0"
+    }
+}
