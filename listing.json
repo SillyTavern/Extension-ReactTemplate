@@ -2,10 +2,10 @@
     "description": "One sentence about what your extension does",
     "tags": [],
     "icon": "fa-puzzle-piece",
-    "about": "What it does, and why somebody wants it.",
+    "about": "What it does, in one to three short sentences.",
     "steps": [
-        "The first thing to press or write.",
-        "What you see then."
+        "The first thing to click or enter.",
+        "What happens then."
     ],
     "notes": [],
     "commands": [],
